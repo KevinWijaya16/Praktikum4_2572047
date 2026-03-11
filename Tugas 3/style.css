@@ -1,0 +1,297 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin:0;
+    padding:0;
+}
+
+table{
+    border-collapse:collapse;
+}
+
+.header{
+    width:100%;
+    height: auto;
+    text-align:center;
+}
+
+.header td{
+    background-color:#282b30;
+}
+
+.header td a{
+    display:block;
+    padding:10px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* hover */
+.header td a:hover{
+    background-color:#393e45;
+    cursor:pointer;
+}
+
+/* klik */
+.header td a:active{
+    background-color:#7289da;
+}
+
+.Charmander {
+    width: 100%;
+    height: 85vh;   
+    background-color: #fe9441;
+    border-collapse: collapse;
+}
+
+.Charmander td {
+    border: none;
+    padding: 10;
+}
+
+.Charmander td:first-child {
+    width: 50%;
+}
+
+.Charmander td:last-child {
+    width: 50%;
+}
+
+.Charmander td img {
+    display: block;
+    margin: auto;
+    width: 70%;
+    height: 20%;
+}
+
+.Charmander td.kolom-right{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+    padding: 40px;
+    height: 100%;
+}
+
+.Charmander td.kolom-right .type{
+    font-size: 22px;
+    padding:15px;
+    background-color: black;
+    border-radius: 30px;
+    border: 2px solid black;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.Charmander td.kolom-right .fire{
+    font-size: 22px;
+    padding:15px;
+    margin-top: 1%;
+    background-color:  #f24405;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.Charmander td.kolom-right table{
+    align-items: center;
+    margin: auto;
+    margin-top: 2%;
+    padding: 2px;
+}
+
+
+.Charmander td.kolom-right table td.right{
+    text-align: right;
+    font-size: 20px;
+    padding-right: 2%;
+}
+
+.Charmander td.kolom-right table td.left{
+    text-align: left;
+    font-size: 20px;
+    padding-left: 0%;
+}
+
+.squirtle {
+    width: 100%;
+    height: 85vh;   
+    background-color: #93c8d0;
+    border-collapse: collapse;
+}
+
+.squirtle td {
+    border: none;
+    padding: 10;
+}
+
+.squirtle td:first-child {
+    width: 50%;
+}
+
+.squirtle td:last-child {
+    width: 50%;
+}
+
+.squirtle td img {
+    display: block;
+    margin: auto;
+    width: 70%;
+    height: 80%;
+}
+
+.squirtle td.kolom-right{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+    padding: 40px;
+    height: 100%;
+}
+
+.squirtle td.kolom-right .type{
+    font-size: 22px;
+    padding:15px;
+    background-color: black;
+    border-radius: 30px;
+    border: 2px solid black;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.squirtle td.kolom-right .water{
+    font-size: 22px;
+    padding:15px;
+    margin-top: 1%;
+    background-color:  #1545e4;
+    border: 2px solid #1545e4;
+    border-radius: 30px;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.squirtle td.kolom-right table{
+    align-items: center;
+    margin: auto;
+    margin-top: 2%;
+    padding: 2px;
+}
+
+
+.squirtle td.kolom-right table td.right{
+    text-align: right;
+    font-size: 20px;
+    padding-right: 2%;
+}
+
+.squirtle td.kolom-right table td.left{
+    text-align: left;
+    font-size: 20px;
+    padding-left: 0%;
+}
+
+.bulbasaur {
+    width: 100%;
+    height: 85vh;   
+    background-color: #83ba36 ;
+    border-collapse: collapse;
+}
+
+.bulbasaur td {
+    border: none;
+    padding: 10;
+}
+
+.bulbasaur td:first-child {
+    width: 50%;
+}
+
+.bulbasaur td:last-child {
+    width: 50%;
+}
+
+.bulbasaur td img {
+    display: block;
+    margin: auto;
+    width: 70%;
+    height: 80%;
+}
+
+.bulbasaur td.kolom-right{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+    padding: 40px;
+    height: 100%;
+}
+
+.bulbasaur td.kolom-right .type{
+    font-size: 22px;
+    padding:15px;
+    background-color: black;
+    border-radius: 30px;
+    border: 2px solid black;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.bulbasaur td.kolom-right .grass{
+    font-size: 22px;
+    padding:15px;
+    margin-top: 1%;
+    background-color:  #107800 ;
+    border: 2px solid #107800 ;
+    border-radius: 30px;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.bulbasaur td.kolom-right .poison{
+    font-size: 22px;
+    padding:15px;
+    margin-top: 1%;
+    background-color:  #7b63ad;
+    border: 2px solid #7b63ad;
+    border-radius: 30px;
+    padding-left: 8%;
+    padding-right: 8%;
+    color:white;
+    font-weight:bold;   
+}
+
+.bulbasaur td.kolom-right table{
+    align-items: center;
+    margin: auto;
+    margin-top: 2%;
+    padding: 2px;
+}
+
+
+.bulbasaur td.kolom-right table td.right{
+    text-align: right;
+    font-size: 20px;
+    padding-right: 2%;
+}
+
+.bulbasaur td.kolom-right table td.left{
+    text-align: left;
+    font-size: 20px;
+    padding-left: 0%;
+}
