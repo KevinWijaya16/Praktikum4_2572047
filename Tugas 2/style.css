@@ -46,7 +46,8 @@ margin:3px 15px 10px 15px;
 hr{
 border:none;
 border-top:1px solid #3f4147;
-margin:10px 0;
+margin: auto;
+width: 90%;
 }
 
 .info-title{
